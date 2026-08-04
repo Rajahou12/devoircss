@@ -1,0 +1,30 @@
+body { 
+ background-color: green; 
+ font-family: Georgia, 'Times New Roman', Times, serif;
+ margin: 20px;
+}
+nav{
+ background-color: green;
+ padding: 10px;
+ border-radius: 5px;
+}
+nav a {
+ color: white;
+ text-decoration: none;
+ margin-right: 15px;
+ font-weight: bold;
+}
+form{
+ background: white;
+ padding: 20px;
+ border-radius: 5px;
+ max-width: 400px;
+}
+input, textarea {
+ width: 100%;
+ padding: 8px;
+ margin-top: 5px;
+}
+img{
+ width: 150px;
+ height: auto;
